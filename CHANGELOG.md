@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.4.3](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.2...v2.4.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* update docs and default message for too many challenges ([9970ec4](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/9970ec4417f84eb26cbcd737f2e5e3045858e264))
+
+
+### Dependencies
+
+* **deps-dev:** Bump com.diffplug.spotless:spotless-maven-plugin ([12a0721](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/12a07211ed3c414f9640f9f308aa202e7fa8aec1))
+* **deps-dev:** Bump org.mockito:mockito-core from 5.24.0 to 5.25.0 ([aaf4e19](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/aaf4e1988e85ba6f3c697bffff030a564c6330df))
+* **deps-dev:** Bump org.mockito:mockito-junit-jupiter ([cbaf27c](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/cbaf27ce26b9829e56e16e01c75a9538c4d82865))
+* **deps:** Bump com.fasterxml.jackson.core:jackson-databind ([d69fe35](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/d69fe355dfbd0fe39502bc49a4b15969af305b2d))
+
 ## [2.4.2](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.1...v2.4.2) (2026-11-09)
 
 

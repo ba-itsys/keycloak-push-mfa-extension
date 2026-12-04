@@ -47,6 +47,14 @@ Additionally, the following events fire `LOGIN_ERROR` via the [Keycloak Event Br
 - **Set a reasonable failure threshold.** Since only explicit denials count, the threshold can be lower than you might expect for a traditional MFA authenticator.
 - **Use wait challenge rate limiting** as a complementary measure (see [SPI Reference — Wait Challenge Rate Limiting](spi-reference.md#wait-challenge-rate-limiting)). It throttles challenge creation with exponential backoff, independent of the brute force protector.
 
+## Pending Challenge Ownership
+
+`maxPendingChallenges` limits the number of simultaneous login challenges for a user. It does not identify which browser started the pending login. With the default limit of `1`, if the account owner and someone who knows the user's password start logging in at about the same time, whichever request first gets the creation lock gets the slot. The other request is rejected with HTTP 429 (“too many pending challenges”). This blocks the attacker when the owner's request wins, but the owner has no priority if the other request wins. In that case the owner's other browser is rejected until the pending challenge is resolved or expires. The owner's device may show only the request created by the other browser.
+
+Approving a challenge allows the authentication flow that created it to continue past Push MFA. Users should approve a request only when they recognize and can verify the sign in. If a request is unexpected or cannot be verified, they should deny it or contact their administrator. Denial may count toward Keycloak's brute force protection as described above. The “too many pending challenges” response is not evidence that the pending request belongs to the browser showing that response.
+
+This is an availability and user confirmation limitation of the one pending challenge policy. A password holder can also refresh a pending login to request another push. Enable `waitChallengeEnabled` to apply exponential backoff to later challenge creation. It is disabled by default and does not prevent the first challenge. Number matching or PIN verification can add a comparison when the user can see the expected value in a sign in flow they started. It does not identify who created a pending challenge.
+
 ## Obligations for Mobile App Implementations
 
 ### Verify Every JWT

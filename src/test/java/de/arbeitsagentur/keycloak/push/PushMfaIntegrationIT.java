@@ -788,8 +788,8 @@ class PushMfaIntegrationIT {
                 "Second session should be blocked while a challenge is pending");
         String message = error.getMessage().toLowerCase();
         assertTrue(
-                message.contains("pending push approval"),
-                "Expected error message to contain 'pending push approval' but got: " + error.getMessage());
+                message.contains("already waiting for approval"),
+                "Expected error message to contain 'already waiting for approval' but got: " + error.getMessage());
 
         deviceClient.respondToChallenge(
                 firstChallenge.confirmToken(), firstChallenge.challengeId(), PushMfaConstants.CHALLENGE_DENY);
@@ -1586,7 +1586,7 @@ class PushMfaIntegrationIT {
         return normalized.contains("wait")
                 || normalized.contains("rate limit")
                 || normalized.contains("too many")
-                || normalized.contains("pending push approval");
+                || normalized.contains("already waiting for approval");
     }
 
     private JsonNode awaitPushCredential(String userId) throws Exception {

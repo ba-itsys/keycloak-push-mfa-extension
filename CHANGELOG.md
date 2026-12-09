@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.4](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.3...v2.4.4) (2026-12-09)
+
+
+### Dependencies
+
+* **deps-dev:** Bump com.nimbusds:nimbus-jose-jwt from 10.10 to 10.11 ([af46ef0](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/af46ef083546285bb5d0c16b87a9e810ade7e0a4))
+
 ## [2.4.3](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.2...v2.4.3) (2026-12-04)
 
 

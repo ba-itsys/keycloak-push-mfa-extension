@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.4.4](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.3...v2.4.4) (2026-12-14)
+
+
+### Dependencies
+
+* **deps-dev:** Bump com.nimbusds:nimbus-jose-jwt from 10.10 to 10.11 ([af46ef0](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/af46ef083546285bb5d0c16b87a9e810ade7e0a4))
+* **deps-dev:** Bump com.nimbusds:nimbus-jose-jwt from 10.11 to 10.11.1 ([4195627](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/4195627fe46369ddbdabe08d698a985291f80b64))
+* **deps-dev:** Bump org.apache.maven.plugins:maven-failsafe-plugin ([937db86](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/937db86d3ef7f19e0fa02e42fd574da5aa1351cf))
+* **deps-dev:** Bump org.apache.maven.plugins:maven-surefire-plugin ([9402f47](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/9402f471bca962b204795142b1f6384a164ceb15))
+
 ## [2.4.3](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.2...v2.4.3) (2026-12-04)
 
 

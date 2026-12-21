@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.0](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.4...v2.5.0) (2026-12-21)
+
+
+### Features
+
+* Upgrade to Keycloak 26.8.4 ([5c09e1a](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/5c09e1aae131595512fed87a8b75ee5de6333c25))
+
 ## [2.4.4](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.3...v2.4.4) (2026-12-14)
 
 

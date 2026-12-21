@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.1](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.5.0...v2.5.1) (2026-12-21)
+
+
+### Dependencies
+
+* **deps:** Bump com.fasterxml.jackson.core:jackson-databind ([171962b](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/171962bfe3821b551f858204806d9cd908c9ebd1))
+
 ## [2.5.0](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.4.4...v2.5.0) (2026-12-21)
 
 

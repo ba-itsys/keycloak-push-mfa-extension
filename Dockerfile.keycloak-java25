@@ -1,4 +1,4 @@
-ARG KEYCLOAK_VERSION=26.8.1
+ARG KEYCLOAK_VERSION=26.8.4
 
 FROM eclipse-temurin:25-jre AS jre
 FROM quay.io/keycloak/keycloak:${KEYCLOAK_VERSION}

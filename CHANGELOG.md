@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.2](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.5.1...v2.5.2) (2026-12-28)
+
+
+### Dependencies
+
+* **deps:** Bump org.apache.maven.plugins:maven-source-plugin ([3e4ee66](https://github.com/ba-itsys/keycloak-push-mfa-extension/commit/3e4ee66c12f66b21ca4e5dd2f373db3e841fb6dc))
+
 ## [2.5.1](https://github.com/ba-itsys/keycloak-push-mfa-extension/compare/v2.5.0...v2.5.1) (2026-12-21)
 
 

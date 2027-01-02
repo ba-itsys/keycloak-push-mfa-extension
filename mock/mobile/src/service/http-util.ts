@@ -15,11 +15,7 @@ export async function postEnrollComplete(
   if (dPop && dPop.trim().length > 0) {
     headers.DPoP = dPop;
   }
-  return await post(
-    ENROLL_COMPLETE_URL,
-    headers,
-    JSON.stringify({ token: enrollReplyToken }),
-  );
+  return await post(ENROLL_COMPLETE_URL, headers, JSON.stringify({ token: enrollReplyToken }));
 }
 
 export async function postAccessToken(dPop: string) {

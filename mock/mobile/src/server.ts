@@ -60,7 +60,11 @@ app.post('/confirm-login', async (req, res) => {
 
     const effectiveAction = (action ?? 'approve').trim().toLowerCase();
     const tokenUserVerification = confirmValues.userVerification;
-    const effectiveUserVerification = firstNonBlank(userVerification, tokenUserVerification, context);
+    const effectiveUserVerification = firstNonBlank(
+      userVerification,
+      tokenUserVerification,
+      context,
+    );
 
     const credentialId = confirmValues.userId;
     const challengeId = confirmValues.challengeId;
@@ -85,7 +89,11 @@ app.post('/confirm-login', async (req, res) => {
     // RFC 9449: htu must exclude query and fragment parts
     const pendingHtu = LOGIN_PENDING_URL;
     const pendingDpop = await createDpopProofWithAth(credentialId, 'GET', pendingHtu, accessToken);
-    const pendingResponse = await getPendingChallenges(pendingUrl.toString(), pendingDpop, accessToken);
+    const pendingResponse = await getPendingChallenges(
+      pendingUrl.toString(),
+      pendingDpop,
+      accessToken,
+    );
     if (!pendingResponse.ok) {
       return res.status(pendingResponse.status).json({ error: `${await pendingResponse.text()}` });
     }

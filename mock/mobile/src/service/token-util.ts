@@ -3,11 +3,13 @@ import {
   exportJWK,
   importPKCS8,
   importSPKI,
-  JWTHeaderParameters,
-  JWTPayload,
   SignJWT,
+  type CryptoKey,
+  type JWK,
+  type JWTHeaderParameters,
+  type JWTPayload,
+  type KeyInput,
 } from 'jose';
-import type { JWK, KeyLike } from 'jose';
 import { getKeyPair } from '../model/keys.js';
 import { v4 as uuidv4 } from 'uuid';
 
@@ -188,7 +190,7 @@ async function computeAth(accessToken: string) {
 
 async function keyPairForDevice(
   alg: string,
-): Promise<{ privateKey: KeyLike; publicKey: KeyLike; jwkPub: JWK }> {
+): Promise<{ privateKey: CryptoKey; publicKey: CryptoKey; jwkPub: JWK }> {
   if (alg === ALG_RS256) {
     const { privateKeyString, publicKeyString } = getKeyPair();
 
@@ -205,7 +207,7 @@ async function signDpopJwt(
   payload: JWTPayload,
   protectedHeader: JWTHeaderParameters,
   jti: string,
-  privateKey: KeyLike | Uint8Array | JWK,
+  privateKey: KeyInput,
 ) {
   return await new SignJWT(payload)
     .setProtectedHeader(protectedHeader)
@@ -218,7 +220,7 @@ async function signJwt(
   payload: JWTPayload,
   protectedHeader: JWTHeaderParameters,
   exp: number | string | Date,
-  privateKey: KeyLike | Uint8Array | JWK,
+  privateKey: KeyInput,
 ) {
   return await new SignJWT(payload)
     .setProtectedHeader(protectedHeader)
